@@ -1,0 +1,8 @@
+{
+  "name": "claude-routing-kit",
+  "version": "0.1.0",
+  "description": "Picks the right Claude model tier (haiku / sonnet / opus) for each task. Injects per-tier trade-off analysis on every prompt, recommends one, and asks the user before delegating to a matching subagent.",
+  "author": {
+    "name": "Arik Harrison"
+  }
+}

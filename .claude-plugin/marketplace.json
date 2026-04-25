@@ -1,0 +1,14 @@
+{
+  "name": "claude-routing-kit-marketplace",
+  "owner": {
+    "name": "Arik Harrison"
+  },
+  "plugins": [
+    {
+      "name": "claude-routing-kit",
+      "source": ".",
+      "description": "Per-task model tier picker (haiku / sonnet / opus) with explained trade-offs.",
+      "version": "0.1.0"
+    }
+  ]
+}
