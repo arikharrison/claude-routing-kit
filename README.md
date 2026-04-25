@@ -56,3 +56,4 @@ If it skips that flow, the hook isn't loading. Check `claude --debug` output for
 /plugin uninstall claude-routing-kit
 /plugin marketplace remove <name>
 ```
+# claude-routing-kit
